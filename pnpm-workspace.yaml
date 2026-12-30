@@ -53,3 +53,4 @@ catalogs:
 enableGlobalVirtualStore: false
 
 linkWorkspacePackages: deep
+trustLockfile: true
